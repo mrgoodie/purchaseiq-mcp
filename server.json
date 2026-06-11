@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.purchaseiq/mcp",
-  "description": "Product and seller trust intelligence for purchase decisions — recall data (46k records across US/EU/CA), scam and phishing signals, and an AI trust score with a proceed/caution/avoid verdict.",
+  "description": "Pre-purchase trust checks for AI agents: recalls, scam signals, proceed/caution/avoid verdict.",
   "version": "0.1.0",
   "websiteUrl": "https://purchaseiq.io/mcp",
   "repository": {
