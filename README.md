@@ -1,6 +1,6 @@
 # PurchaseIQ MCP Server
 
-**Pre-purchase trust intelligence for AI agents.** One tool call before checkout: product recalls (46k records across US/EU/CA), seller credibility, scam and phishing signals, and an AI trust verdict — aggregated from 10+ verified sources.
+**Pre-purchase trust intelligence for AI agents.** One tool call before checkout: product recalls (46,000+ records across US/EU/CA/FR), seller credibility, scam and phishing signals, and an AI trust verdict, aggregated from 15+ verified sources.
 
 This repository hosts the [MCP Registry](https://registry.modelcontextprotocol.io) manifest for the hosted PurchaseIQ server. The server itself is remote — there is nothing to install or run.
 
@@ -19,6 +19,21 @@ Transport: Streamable HTTP (stateless JSON-RPC over POST). Registry name: `io.pu
 ```bash
 claude mcp add --transport http purchaseiq https://purchaseiq.io/api/mcp
 ```
+
+**Cline (VS Code)** — add to `cline_mcp_settings.json` (Cline panel → MCP Servers → *Configure MCP Servers*). The `"type"` field is required: without it Cline defaults to the legacy SSE transport, and this server is POST-only streamable HTTP, so the connection fails with a 405.
+
+```json
+{
+  "mcpServers": {
+    "purchaseiq": {
+      "type": "streamableHttp",
+      "url": "https://purchaseiq.io/api/mcp"
+    }
+  }
+}
+```
+
+Then reload the window (Command Palette → *Developer: Reload Window*). Step-by-step agent instructions: [llms-install.md](llms-install.md).
 
 **Cursor, Claude Desktop & other MCP clients** — add to your MCP config (`mcp.json` / `claude_desktop_config.json`):
 
