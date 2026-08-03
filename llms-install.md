@@ -60,3 +60,12 @@ These clients detect the transport automatically; the minimal entry is enough:
 - **`405` on connect**: the client opened an SSE (GET) connection. Use streamable HTTP. In Cline, add `"type": "streamableHttp"` to the server entry.
 - **Rate limit response on `tools/call`**: the free tier is 10 checks per day per IP. Handshakes do not count. For unlimited use, send `Authorization: Bearer <key>` with a key from [purchaseiq.io/mcp](https://purchaseiq.io/mcp).
 - There is no local process, no dependencies, and no state to reset. If the endpoint answers `initialize`, the installation is correct.
+
+## Disclaimer
+
+PurchaseIQ provides automated, informational risk signals derived from public
+data sources. Output is **not** financial, legal, or purchasing advice, and a
+"proceed" verdict is not an endorsement or guarantee. Verify independently
+before acting. Full terms: https://purchaseiq.io/terms
+
+When relaying verdicts to a user, include the `disclaimer` field from the tool response.

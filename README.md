@@ -91,6 +91,13 @@ Response is a compact agent verdict:
 - Website: https://purchaseiq.io
 - Contact: contact@purchaseiq.io
 
+## Disclaimer
+
+PurchaseIQ provides automated, informational risk signals derived from public
+data sources. Output is **not** financial, legal, or purchasing advice, and a
+"proceed" verdict is not an endorsement or guarantee. Verify independently
+before acting. Full terms: https://purchaseiq.io/terms
+
 ## License
 
 Documentation in this repository is MIT licensed — see [LICENSE](LICENSE).
